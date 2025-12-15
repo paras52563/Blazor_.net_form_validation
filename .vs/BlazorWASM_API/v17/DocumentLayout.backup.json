@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DairyIndia\\BlazorWASM_API - 1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{93D32339-6E47-4202-B859-717914F6B76D}|BlazorWASM_API\\Client\\BlazorWASM_API.Client.csproj|d:\\dairyindia\\blazorwasm_api - 1\\blazorwasm_api\\client\\pages\\register.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{93D32339-6E47-4202-B859-717914F6B76D}|BlazorWASM_API\\Client\\BlazorWASM_API.Client.csproj|solutionrelative:blazorwasm_api\\client\\pages\\register.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93D32339-6E47-4202-B859-717914F6B76D}|BlazorWASM_API\\Client\\BlazorWASM_API.Client.csproj|d:\\dairyindia\\blazorwasm_api - 1\\blazorwasm_api\\client\\pages\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{93D32339-6E47-4202-B859-717914F6B76D}|BlazorWASM_API\\Client\\BlazorWASM_API.Client.csproj|solutionrelative:blazorwasm_api\\client\\pages\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93D32339-6E47-4202-B859-717914F6B76D}|BlazorWASM_API\\Client\\BlazorWASM_API.Client.csproj|d:\\dairyindia\\blazorwasm_api - 1\\blazorwasm_api\\client\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{93D32339-6E47-4202-B859-717914F6B76D}|BlazorWASM_API\\Client\\BlazorWASM_API.Client.csproj|solutionrelative:blazorwasm_api\\client\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93D32339-6E47-4202-B859-717914F6B76D}|BlazorWASM_API\\Client\\BlazorWASM_API.Client.csproj|d:\\dairyindia\\blazorwasm_api - 1\\blazorwasm_api\\client\\shared\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{93D32339-6E47-4202-B859-717914F6B76D}|BlazorWASM_API\\Client\\BlazorWASM_API.Client.csproj|solutionrelative:blazorwasm_api\\client\\shared\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93D32339-6E47-4202-B859-717914F6B76D}|BlazorWASM_API\\Client\\BlazorWASM_API.Client.csproj|d:\\dairyindia\\blazorwasm_api - 1\\blazorwasm_api\\client\\models\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93D32339-6E47-4202-B859-717914F6B76D}|BlazorWASM_API\\Client\\BlazorWASM_API.Client.csproj|solutionrelative:blazorwasm_api\\client\\models\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93D32339-6E47-4202-B859-717914F6B76D}|BlazorWASM_API\\Client\\BlazorWASM_API.Client.csproj|d:\\dairyindia\\blazorwasm_api - 1\\blazorwasm_api\\client\\shared\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{93D32339-6E47-4202-B859-717914F6B76D}|BlazorWASM_API\\Client\\BlazorWASM_API.Client.csproj|solutionrelative:blazorwasm_api\\client\\shared\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "D:\\DairyIndia\\BlazorWASM_API - 1\\BlazorWASM_API\\Client\\Shared\\MainLayout.razor",
+              "RelativeDocumentMoniker": "BlazorWASM_API\\Client\\Shared\\MainLayout.razor",
+              "ToolTip": "D:\\DairyIndia\\BlazorWASM_API - 1\\BlazorWASM_API\\Client\\Shared\\MainLayout.razor",
+              "RelativeToolTip": "BlazorWASM_API\\Client\\Shared\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T11:25:12.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "D:\\DairyIndia\\BlazorWASM_API - 1\\BlazorWASM_API\\Client\\Shared\\NavMenu.razor",
+              "RelativeDocumentMoniker": "BlazorWASM_API\\Client\\Shared\\NavMenu.razor",
+              "ToolTip": "D:\\DairyIndia\\BlazorWASM_API - 1\\BlazorWASM_API\\Client\\Shared\\NavMenu.razor",
+              "RelativeToolTip": "BlazorWASM_API\\Client\\Shared\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T10:44:57.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Register.razor",
+              "DocumentMoniker": "D:\\DairyIndia\\BlazorWASM_API - 1\\BlazorWASM_API\\Client\\Pages\\Register.razor",
+              "RelativeDocumentMoniker": "BlazorWASM_API\\Client\\Pages\\Register.razor",
+              "ToolTip": "D:\\DairyIndia\\BlazorWASM_API - 1\\BlazorWASM_API\\Client\\Pages\\Register.razor",
+              "RelativeToolTip": "BlazorWASM_API\\Client\\Pages\\Register.razor",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T10:38:06.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.razor",
+              "DocumentMoniker": "D:\\DairyIndia\\BlazorWASM_API - 1\\BlazorWASM_API\\Client\\Pages\\Index.razor",
+              "RelativeDocumentMoniker": "BlazorWASM_API\\Client\\Pages\\Index.razor",
+              "ToolTip": "D:\\DairyIndia\\BlazorWASM_API - 1\\BlazorWASM_API\\Client\\Pages\\Index.razor",
+              "RelativeToolTip": "BlazorWASM_API\\Client\\Pages\\Index.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T10:37:30.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserModel.cs",
+              "DocumentMoniker": "D:\\DairyIndia\\BlazorWASM_API - 1\\BlazorWASM_API\\Client\\Models\\UserModel.cs",
+              "RelativeDocumentMoniker": "BlazorWASM_API\\Client\\Models\\UserModel.cs",
+              "ToolTip": "D:\\DairyIndia\\BlazorWASM_API - 1\\BlazorWASM_API\\Client\\Models\\UserModel.cs",
+              "RelativeToolTip": "BlazorWASM_API\\Client\\Models\\UserModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T10:36:42.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "D:\\DairyIndia\\BlazorWASM_API - 1\\BlazorWASM_API\\Client\\_Imports.razor",
+              "RelativeDocumentMoniker": "BlazorWASM_API\\Client\\_Imports.razor",
+              "ToolTip": "D:\\DairyIndia\\BlazorWASM_API - 1\\BlazorWASM_API\\Client\\_Imports.razor",
+              "RelativeToolTip": "BlazorWASM_API\\Client\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T10:32:51.321Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

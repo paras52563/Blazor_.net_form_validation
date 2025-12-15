@@ -1,0 +1,58 @@
+﻿@page "/register"
+
+<h3>Register</h3>
+
+<EditForm Model="@user"
+          OnValidSubmit="HandleValidSubmit"
+          OnInvalidSubmit="HandleInvalid">
+
+    <DataAnnotationsValidator />
+   
+
+    <div class="mb-3">
+        <label>Name</label>
+        <InputText class="form-control"
+                   @bind-Value="user.Name" />
+        <ValidationMessage For="@(() => user.Name)" />
+    </div>
+
+    <div class="mb-3">
+        <label>Email</label>
+        <InputText class="form-control"
+                   @bind-Value="user.Email" />
+        <ValidationMessage For="@(() => user.Email)" />
+    </div>
+
+    <div class="mb-3">
+        <label>Password</label>
+        <InputText type="password"
+                   class="form-control"
+                   @bind-Value="user.Password" />
+        <ValidationMessage For="@(() => user.Password)" />
+    </div>
+
+    <div class="mb-3">
+        <label>Age</label>
+        <InputNumber class="form-control"
+                     @bind-Value="user.Age" />
+        <ValidationMessage For="@(() => user.Age)" />
+    </div>
+
+    <button class="btn btn-success" type="submit">
+        Register
+    </button>
+</EditForm>
+
+@code {
+    UserModel user = new();
+
+    void HandleValidSubmit()
+    {
+        Console.WriteLine("Form submitted successfully");
+    }
+
+    void HandleInvalid()
+    {
+        Console.WriteLine("Form has validation errors");
+    }
+}

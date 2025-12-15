@@ -1,0 +1,13 @@
+﻿@page "/"
+
+<PageTitle>Index</PageTitle>
+
+<h1>Hello, @name.ToUpper()!</h1>
+
+Welcome to your new app.
+<input type="text" class="form-control" @bind ="name"/>
+
+
+@code{
+	string name = "Paras";
+}

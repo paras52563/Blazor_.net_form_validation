@@ -1,0 +1,33 @@
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Shared\bin\Debug\net8.0\BlazorWASM_API.Shared.deps.json
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Shared\bin\Debug\net8.0\BlazorWASM_API.Shared.dll
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Shared\bin\Debug\net8.0\BlazorWASM_API.Shared.pdb
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Shared\obj\Debug\net8.0\BlazorWASM_API.Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Shared\obj\Debug\net8.0\BlazorWASM_API.Shared.AssemblyInfoInputs.cache
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Shared\obj\Debug\net8.0\BlazorWASM_API.Shared.AssemblyInfo.cs
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Shared\obj\Debug\net8.0\BlazorWASM_API.Shared.csproj.CoreCompileInputs.cache
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Shared\obj\Debug\net8.0\BlazorWASM_API.Shared.dll
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Shared\obj\Debug\net8.0\refint\BlazorWASM_API.Shared.dll
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Shared\obj\Debug\net8.0\BlazorWASM_API.Shared.pdb
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Shared\obj\Debug\net8.0\ref\BlazorWASM_API.Shared.dll
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Shared\bin\Debug\net8.0\BlazorWASM_API.Shared.deps.json
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Shared\bin\Debug\net8.0\BlazorWASM_API.Shared.dll
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Shared\bin\Debug\net8.0\BlazorWASM_API.Shared.pdb
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Shared\obj\Debug\net8.0\BlazorWASM_API.Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Shared\obj\Debug\net8.0\BlazorWASM_API.Shared.AssemblyInfoInputs.cache
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Shared\obj\Debug\net8.0\BlazorWASM_API.Shared.AssemblyInfo.cs
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Shared\obj\Debug\net8.0\BlazorWASM_API.Shared.csproj.CoreCompileInputs.cache
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Shared\obj\Debug\net8.0\BlazorWASM_API.Shared.dll
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Shared\obj\Debug\net8.0\refint\BlazorWASM_API.Shared.dll
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Shared\obj\Debug\net8.0\BlazorWASM_API.Shared.pdb
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Shared\obj\Debug\net8.0\ref\BlazorWASM_API.Shared.dll
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Shared\bin\Debug\net8.0\BlazorWASM_API.Shared.deps.json
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Shared\bin\Debug\net8.0\BlazorWASM_API.Shared.dll
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Shared\bin\Debug\net8.0\BlazorWASM_API.Shared.pdb
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Shared\obj\Debug\net8.0\BlazorWASM_API.Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Shared\obj\Debug\net8.0\BlazorWASM_API.Shared.AssemblyInfoInputs.cache
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Shared\obj\Debug\net8.0\BlazorWASM_API.Shared.AssemblyInfo.cs
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Shared\obj\Debug\net8.0\BlazorWASM_API.Shared.csproj.CoreCompileInputs.cache
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Shared\obj\Debug\net8.0\BlazorWASM_API.Shared.dll
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Shared\obj\Debug\net8.0\refint\BlazorWASM_API.Shared.dll
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Shared\obj\Debug\net8.0\BlazorWASM_API.Shared.pdb
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Shared\obj\Debug\net8.0\ref\BlazorWASM_API.Shared.dll

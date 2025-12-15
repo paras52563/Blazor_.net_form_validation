@@ -1,0 +1,198 @@
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorWASM_API.Client.staticwebassets.runtime.json
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\appsettings.Development.json
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\appsettings.json
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorDebugProxy\BrowserDebugHost.dll
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorDebugProxy\BrowserDebugHost.runtimeconfig.json
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorDebugProxy\BrowserDebugProxy.dll
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorDebugProxy\Microsoft.CodeAnalysis.CSharp.dll
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorDebugProxy\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorDebugProxy\Microsoft.CodeAnalysis.dll
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorDebugProxy\Microsoft.CodeAnalysis.Scripting.dll
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorDebugProxy\Microsoft.FileFormats.dll
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorDebugProxy\Microsoft.NET.WebAssembly.Webcil.dll
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorDebugProxy\Microsoft.SymbolStore.dll
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorDebugProxy\Newtonsoft.Json.dll
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorWASM_API.Server.staticwebassets.runtime.json
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorWASM_API.Server.exe
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorWASM_API.Server.deps.json
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorWASM_API.Server.runtimeconfig.json
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorWASM_API.Server.dll
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorWASM_API.Server.pdb
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.AspNetCore.Authorization.dll
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.AspNetCore.Components.dll
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.AspNetCore.Components.Forms.dll
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.AspNetCore.Components.Web.dll
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.AspNetCore.Components.WebAssembly.dll
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.AspNetCore.Components.WebAssembly.Server.dll
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.AspNetCore.Metadata.dll
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Binder.dll
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Json.dll
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.JSInterop.dll
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.JSInterop.WebAssembly.dll
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorWASM_API.Client.dll
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorWASM_API.Shared.dll
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorWASM_API.Client.pdb
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorWASM_API.Shared.pdb
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\BlazorWASM_API.Server.csproj.AssemblyReference.cache
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\BlazorWASM_API.Server.GeneratedMSBuildEditorConfig.editorconfig
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\BlazorWASM_API.Server.AssemblyInfoInputs.cache
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\BlazorWASM_API.Server.AssemblyInfo.cs
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\BlazorWASM_API.Server.csproj.CoreCompileInputs.cache
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\BlazorWASM_API.Server.MvcApplicationPartsAssemblyInfo.cache
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\BlazorWASM_API.Server.RazorAssemblyInfo.cache
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\BlazorWASM_API.Server.RazorAssemblyInfo.cs
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\staticwebassets.build.json
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\staticwebassets.development.json
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\staticwebassets\msbuild.BlazorWASM_API.Server.Microsoft.AspNetCore.StaticWebAssets.props
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\staticwebassets\msbuild.build.BlazorWASM_API.Server.props
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.BlazorWASM_API.Server.props
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.BlazorWASM_API.Server.props
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\staticwebassets.pack.json
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\scopedcss\bundle\BlazorWASM_API.Server.styles.css
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\BlazorWA.B86BBAA4.Up2Date
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\BlazorWASM_API.Server.dll
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\refint\BlazorWASM_API.Server.dll
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\BlazorWASM_API.Server.pdb
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\BlazorWASM_API.Server.genruntimeconfig.cache
+D:\Mohanraj\trial\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\ref\BlazorWASM_API.Server.dll
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\appsettings.Development.json
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\appsettings.json
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorDebugProxy\BrowserDebugHost.dll
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorDebugProxy\BrowserDebugHost.runtimeconfig.json
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorDebugProxy\BrowserDebugProxy.dll
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorDebugProxy\Microsoft.CodeAnalysis.CSharp.dll
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorDebugProxy\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorDebugProxy\Microsoft.CodeAnalysis.dll
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorDebugProxy\Microsoft.CodeAnalysis.Scripting.dll
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorDebugProxy\Microsoft.FileFormats.dll
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorDebugProxy\Microsoft.NET.WebAssembly.Webcil.dll
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorDebugProxy\Microsoft.SymbolStore.dll
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorDebugProxy\Newtonsoft.Json.dll
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorWASM_API.Client.staticwebassets.runtime.json
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorWASM_API.Client.staticwebassets.endpoints.json
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorWASM_API.Server.staticwebassets.runtime.json
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorWASM_API.Server.staticwebassets.endpoints.json
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorWASM_API.Server.exe
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorWASM_API.Server.deps.json
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorWASM_API.Server.runtimeconfig.json
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorWASM_API.Server.dll
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorWASM_API.Server.pdb
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.AspNetCore.Authorization.dll
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.AspNetCore.Components.dll
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.AspNetCore.Components.Forms.dll
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.AspNetCore.Components.Web.dll
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.AspNetCore.Components.WebAssembly.dll
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.AspNetCore.Components.WebAssembly.Server.dll
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.AspNetCore.Metadata.dll
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Binder.dll
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Json.dll
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.JSInterop.dll
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.JSInterop.WebAssembly.dll
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorWASM_API.Client.dll
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorWASM_API.Shared.dll
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorWASM_API.Client.pdb
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorWASM_API.Shared.pdb
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\BlazorWASM_API.Server.csproj.AssemblyReference.cache
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\BlazorWASM_API.Server.GeneratedMSBuildEditorConfig.editorconfig
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\BlazorWASM_API.Server.AssemblyInfoInputs.cache
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\BlazorWASM_API.Server.AssemblyInfo.cs
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\BlazorWASM_API.Server.csproj.CoreCompileInputs.cache
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\BlazorWASM_API.Server.MvcApplicationPartsAssemblyInfo.cache
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\BlazorWASM_API.Server.RazorAssemblyInfo.cache
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\BlazorWASM_API.Server.RazorAssemblyInfo.cs
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\scopedcss\bundle\BlazorWASM_API.Server.styles.css
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\staticwebassets.build.json
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\staticwebassets.development.json
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\BlazorWA.B86BBAA4.Up2Date
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\BlazorWASM_API.Server.dll
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\refint\BlazorWASM_API.Server.dll
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\BlazorWASM_API.Server.pdb
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\BlazorWASM_API.Server.genruntimeconfig.cache
+D:\PS\Mohan\BlazorWASM_API\BlazorWASM_API\Server\obj\Debug\net8.0\ref\BlazorWASM_API.Server.dll
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\appsettings.Development.json
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\appsettings.json
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorDebugProxy\BrowserDebugHost.dll
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorDebugProxy\BrowserDebugHost.runtimeconfig.json
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorDebugProxy\BrowserDebugProxy.dll
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorDebugProxy\Microsoft.CodeAnalysis.CSharp.dll
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorDebugProxy\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorDebugProxy\Microsoft.CodeAnalysis.dll
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorDebugProxy\Microsoft.CodeAnalysis.Scripting.dll
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorDebugProxy\Microsoft.FileFormats.dll
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorDebugProxy\Microsoft.NET.WebAssembly.Webcil.dll
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorDebugProxy\Microsoft.SymbolStore.dll
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorDebugProxy\Newtonsoft.Json.dll
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorWASM_API.Client.staticwebassets.runtime.json
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorWASM_API.Client.staticwebassets.endpoints.json
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorWASM_API.Server.staticwebassets.runtime.json
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorWASM_API.Server.staticwebassets.endpoints.json
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorWASM_API.Server.exe
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorWASM_API.Server.deps.json
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorWASM_API.Server.runtimeconfig.json
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorWASM_API.Server.dll
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorWASM_API.Server.pdb
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.AspNetCore.Authorization.dll
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.AspNetCore.Components.dll
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.AspNetCore.Components.Forms.dll
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.AspNetCore.Components.Web.dll
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.AspNetCore.Components.WebAssembly.dll
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.AspNetCore.Components.WebAssembly.Server.dll
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.AspNetCore.Metadata.dll
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Binder.dll
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Json.dll
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.JSInterop.dll
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\Microsoft.JSInterop.WebAssembly.dll
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorWASM_API.Client.dll
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorWASM_API.Shared.dll
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorWASM_API.Client.pdb
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\bin\Debug\net8.0\BlazorWASM_API.Shared.pdb
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\obj\Debug\net8.0\BlazorWASM_API.Server.csproj.AssemblyReference.cache
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\obj\Debug\net8.0\BlazorWASM_API.Server.GeneratedMSBuildEditorConfig.editorconfig
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\obj\Debug\net8.0\BlazorWASM_API.Server.AssemblyInfoInputs.cache
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\obj\Debug\net8.0\BlazorWASM_API.Server.AssemblyInfo.cs
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\obj\Debug\net8.0\BlazorWASM_API.Server.csproj.CoreCompileInputs.cache
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\obj\Debug\net8.0\BlazorWASM_API.Server.MvcApplicationPartsAssemblyInfo.cache
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\obj\Debug\net8.0\BlazorWASM_API.Server.RazorAssemblyInfo.cache
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\obj\Debug\net8.0\BlazorWASM_API.Server.RazorAssemblyInfo.cs
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\obj\Debug\net8.0\scopedcss\bundle\BlazorWASM_API.Server.styles.css
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\obj\Debug\net8.0\staticwebassets.build.json
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\obj\Debug\net8.0\staticwebassets.development.json
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\obj\Debug\net8.0\staticwebassets\msbuild.BlazorWASM_API.Server.Microsoft.AspNetCore.StaticWebAssets.props
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\obj\Debug\net8.0\staticwebassets\msbuild.BlazorWASM_API.Server.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\obj\Debug\net8.0\staticwebassets\msbuild.build.BlazorWASM_API.Server.props
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.BlazorWASM_API.Server.props
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.BlazorWASM_API.Server.props
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\obj\Debug\net8.0\staticwebassets.pack.json
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\obj\Debug\net8.0\BlazorWA.B86BBAA4.Up2Date
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\obj\Debug\net8.0\BlazorWASM_API.Server.dll
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\obj\Debug\net8.0\refint\BlazorWASM_API.Server.dll
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\obj\Debug\net8.0\BlazorWASM_API.Server.pdb
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\obj\Debug\net8.0\BlazorWASM_API.Server.genruntimeconfig.cache
+D:\DairyIndia\BlazorWASM_API - 1\BlazorWASM_API\Server\obj\Debug\net8.0\ref\BlazorWASM_API.Server.dll
